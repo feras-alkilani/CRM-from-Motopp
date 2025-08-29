@@ -1,3 +1,6 @@
 [submodule "django-crm"]
 	path = django-crm
 	url = https://github.com/feras-alkilani/Django-CRM.git
+[submodule "react-crm"]
+	path = react-crm
+	url = https://github.com/feras-alkilani/react-crm.git
